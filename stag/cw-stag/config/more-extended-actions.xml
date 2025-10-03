@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+    <action>
+        <triggers>
+            <keyphrase>open</keyphrase>
+            <keyphrase>unlock</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>trapdoor</entity>
+            <entity>key</entity>
+        </subjects>
+        <consumed>
+            <entity>key</entity>
+        </consumed>
+        <produced>
+            <entity>cellar</entity>
+        </produced>
+        <narration>You unlock the door and see steps leading down into a cellar</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>unseal</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>trapdoor</entity>
+            <entity>key</entity>
+            <entity>cabin</entity>
+        </subjects>
+        <consumed>
+            <entity>key</entity>
+        </consumed>
+        <produced>
+            <entity>cellar</entity>
+        </produced>
+        <narration>You unlock the door and see steps leading down into a cellar</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>unbolt</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>trapdoor</entity>
+            <entity>key</entity>
+            <entity>cellar</entity>
+        </subjects>
+        <consumed>
+            <entity>key</entity>
+        </consumed>
+        <produced>
+            <entity>cellar</entity>
+        </produced>
+        <narration>You unlock the door and see steps leading down into a cellar</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>chop</keyphrase>
+            <keyphrase>cut</keyphrase>
+            <keyphrase>cut down</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>tree</entity>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+            <entity>tree</entity>
+        </consumed>
+        <produced>
+            <entity>log</entity>
+        </produced>
+        <narration>You cut down the tree with the axe</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>teleport</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>magicwand</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+            <entity>key</entity>
+        </produced>
+        <narration>With the power of your mind, you teleported the key to your current location</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>chop</keyphrase>
+            <keyphrase>cut</keyphrase>
+            <keyphrase>cut down</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>knight</entity>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+            <entity>knight</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You chop off the Black Knight's arms, and he says 'Tis only a flesh wound!' and then falls over</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>drink</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>potion</entity>
+        </subjects>
+        <consumed>
+            <entity>potion</entity>
+        </consumed>
+        <produced>
+            <entity>health</entity>
+        </produced>
+        <narration>You drink the potion and your health improves</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>fight</keyphrase>
+            <keyphrase>hit</keyphrase>
+            <keyphrase>attack</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>elf</entity>
+        </subjects>
+        <consumed>
+            <entity>health</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You attack the elf, but he fights back and you lose some health</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>pay</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>elf</entity>
+            <entity>coin</entity>
+        </subjects>
+        <consumed>
+            <entity>coin</entity>
+        </consumed>
+        <produced>
+            <entity>shovel</entity>
+        </produced>
+        <narration>You pay the elf your silver coin and he produces a shovel</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>bridge</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>log</entity>
+            <entity>river</entity>
+        </subjects>
+        <consumed>
+            <entity>log</entity>
+        </consumed>
+        <produced>
+            <entity>clearing</entity>
+        </produced>
+        <narration>You bridge the river with the log and can now reach the other side</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>dig</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>ground</entity>
+            <entity>shovel</entity>
+        </subjects>
+        <consumed>
+            <entity>ground</entity>
+        </consumed>
+        <produced>
+            <entity>hole</entity>
+            <entity>gold</entity>
+        </produced>
+        <narration>You dig into the soft ground and unearth a pot of gold !!!</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>blow</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>horn</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+            <entity>lumberjack</entity>
+        </produced>
+        <narration>You blow the horn and as if by magic, a lumberjack appears !</narration>
+    </action>
+
+
+    <action>
+        <triggers>
+            <keyphrase>swing</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+            <entity>forest</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You swung the axe and smashed the door, destroying the path to the forest.</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>throw</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+            <entity>castle</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You threw the axe and cut the drawbridge chain, destroying the path to the castle.</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>pull</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>lever</entity>
+        </subjects>
+        <consumed>
+            <entity>monster</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You pulled the lever and far off, in the cabin, the monster fell through a hidden trap and vanished.</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>flip</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>coin</entity>
+        </subjects>
+        <consumed>
+            <entity>sword</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You pulled the lever and far off, in the cabin, the monster fell through a hidden trap and vanished.</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>testproduce-nonexistent</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+            <entity>sword</entity>
+        </produced>
+        <narration>Testing produce with entity that doesn't exist in game</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>testproduce-notinstore</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+            <entity>axe</entity>
+        </produced>
+        <narration>Testing produce with entity that exists in game but isn't in storeroom</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>testproducelocation-invalid</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+            <entity>castle</entity>
+        </produced>
+        <narration>Testing produce with location that does not exist in game</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>testproducelocation-pathalreadyexists</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+            <entity>forest</entity>
+        </produced>
+        <narration>Testing produce with path that already exists</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>fight</keyphrase>
+            <keyphrase>hit</keyphrase>
+            <keyphrase>attack</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>monster</entity>
+        </subjects>
+        <consumed>
+            <entity>health</entity>
+            <entity>health</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You attack the monster, but he fights back and you lose some health</narration>
+    </action>
+
+</actions>

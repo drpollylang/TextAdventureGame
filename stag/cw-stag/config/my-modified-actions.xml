@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+    <action>
+        <triggers>
+            <keyphrase>open</keyphrase>
+            <keyphrase>unlock</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>trapdoor</entity>
+            <entity>key</entity>
+        </subjects>
+        <consumed>
+            <entity>key</entity>
+        </consumed>
+        <produced>
+            <entity>cellar</entity>
+        </produced>
+        <narration>You unlock the door and see steps leading down into a cellar</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>open</keyphrase>
+            <keyphrase>unlock</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>portal</entity>
+            <entity>key</entity>
+        </subjects>
+        <consumed>
+            <entity>key</entity>
+        </consumed>
+        <produced>
+            <entity>garden</entity>
+        </produced>
+        <narration>You unlock the door to reveal a beautiful but overgrown secret garden.</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>chop</keyphrase>
+            <keyphrase>cut</keyphrase>
+            <keyphrase>cut down</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>tree</entity>
+            <entity>axe</entity>
+        </subjects>
+        <consumed>
+            <entity>tree</entity>
+            <entity>tunnel</entity>
+        </consumed>
+        <produced>
+            <entity>log</entity>
+        </produced>
+        <narration>You cut down the tree with the axe. It fell across the mouth of the tunnel blocking it</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>pull</keyphrase>
+            <keyphrase>push</keyphrase>
+            <keyphrase>tug</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>lever</entity>
+        </subjects>
+        <consumed>
+            <entity>monster</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You pulled the level and far away in the cabin the monster fell through the hidden trap and vanished</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>drink</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>potion</entity>
+        </subjects>
+        <consumed>
+            <entity>potion</entity>
+        </consumed>
+        <produced>
+            <entity>health</entity>
+        </produced>
+        <narration>You drink the potion and your health improves</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>fight</keyphrase>
+            <keyphrase>hit</keyphrase>
+            <keyphrase>attack</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>elf</entity>
+        </subjects>
+        <consumed>
+            <entity>health</entity>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>You attack the elf, but he fights back and you lose some health</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>pay</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>elf</entity>
+            <entity>coin</entity>
+        </subjects>
+        <consumed>
+            <entity>coin</entity>
+        </consumed>
+        <produced>
+            <entity>shovel</entity>
+        </produced>
+        <narration>You pay the elf your silver coin and he produces a shovel</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>poison</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>guard</entity>
+            <entity>belladonna</entity>
+        </subjects>
+        <consumed>
+            <entity>belladonna</entity>
+            <entity>guard</entity>
+        </consumed>
+        <produced>
+            <entity>castle</entity>
+        </produced>
+        <narration>You slipped the belladonna into the guard's beer. After a few minutes, he groaned in discomfort and ran away, clutching his stomach in pain.</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>talkto</keyphrase>
+            <keyphrase>talk</keyphrase>
+            <keyphrase>speakto</keyphrase>
+            <keyphrase>speak</keyphrase>
+            <keyphrase>approach</keyphrase>
+            <keyphrase>beseech</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>king</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+        </produced>
+        <narration>The King considers your words, then slowly nods. In recognition of your valour during your adventures, he appoints you a Knight of the Realm. You win!</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>bridge</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>log</entity>
+            <entity>river</entity>
+        </subjects>
+        <consumed>
+            <entity>log</entity>
+        </consumed>
+        <produced>
+            <entity>clearing</entity>
+        </produced>
+        <narration>You bridge the river with the log and can now reach the other side</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>dig</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>ground</entity>
+            <entity>shovel</entity>
+        </subjects>
+        <consumed>
+            <entity>ground</entity>
+        </consumed>
+        <produced>
+            <entity>hole</entity>
+            <entity>gold</entity>
+        </produced>
+        <narration>You dig into the soft ground and unearth a pot of gold !!!</narration>
+    </action>
+
+    <action>
+        <triggers>
+            <keyphrase>blow</keyphrase>
+        </triggers>
+        <subjects>
+            <entity>horn</entity>
+        </subjects>
+        <consumed>
+        </consumed>
+        <produced>
+            <entity>lumberjack</entity>
+        </produced>
+        <narration>You blow the horn and as if by magic, a lumberjack appears !</narration>
+    </action>
+
+</actions>

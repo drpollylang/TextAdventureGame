@@ -1,0 +1,150 @@
+digraph layout {
+    /* ortho splines just makes the arrows into straight lines (rather than curvy ones !) */
+    splines = ortho;
+    /* space everything out a bit to make it easier to see (for larger models) */
+    graph [ranksep="1" nodesep="1"];
+    node [shape = "rect"];
+
+    subgraph locations {
+
+        subgraph cluster001 {
+            node [shape = "none"];
+            cabin [description = "A log cabin in the woods"];
+            subgraph artefacts {
+                node [shape = "diamond"];
+                potion [description = "A bottle of magic potion"];
+                axe [description = "A razor sharp axe"];
+                coin [description = "A silver coin"];
+            }
+            subgraph characters {
+                node [shape = "ellipse"];
+                monster [description = "A terrifying eldritch monster with a thousand writhing tentacles"];
+            }
+            subgraph furniture {
+                node [shape = "hexagon"];
+                trapdoor [description = "A locked wooden trapdoor in the floor"];
+                portal [description = "A cobweb-hung locked portal. Where does it lead?"];
+            }
+        }
+
+        subgraph cluster002 {
+            node [shape = "none"];
+            forest [description = "A deep dark forest"];
+            subgraph artefacts {
+                node [shape = "diamond"];
+                key [description = "A rusty old key"];
+            }
+            subgraph furniture {
+                node [shape = "hexagon"];
+                tree [description = "A tall pine tree"];
+                lever [description = "A conspicuous lever"];
+            }
+        }
+
+        subgraph cluster003 {
+            node [shape = "none"];
+            cellar [description = "A dusty cellar"]
+            subgraph characters {
+                node [shape = "ellipse"];
+                elf [description = "An angry looking Elf"];
+            }
+        }
+
+        subgraph cluster004 {
+            node [shape = "none"];
+            riverbank [description = "A grassy riverbank"]
+            subgraph artefacts {
+                node [shape = "diamond"];
+                horn [description = "An old brass horn"];
+            }
+            subgraph furniture {
+                node [shape = "hexagon"];
+                river [description = "A fast flowing river"];
+            }
+        }
+
+        subgraph cluster005 {
+            node [shape = "none"];
+            tunnel [description = "A dark and ominous tunnel"]
+        }
+
+        subgraph cluster006 {
+            node [shape = "none"];
+            clearing [description = "A clearing in the woods"]
+            subgraph furniture {
+                node [shape = "hexagon"];
+                ground [description = "It looks like the soil has been recently disturbed"];
+            }
+        }
+
+        subgraph cluster007 {
+            node [shape = "none"];
+            castlegate [description = "An intimidating portcullis over a moat. Above, distant tower turrets bearing colourful flags can just be seen."]
+            subgraph characters {
+                node [shape = "ellipse"];
+                guard [description = "A guard sitting on a box, drinking a flagon of beer."];
+            }
+        }
+
+        subgraph cluster008 {
+            node [shape = "none"];
+            garden [description = "An overgrown secret garden"]
+            subgraph furniture {
+                node [shape = "hexagon"];
+                statue [description = "A lichen-covered marble statue of an angel"];
+            }
+            subgraph artefacts {
+                node [shape = "diamond"];
+                belladonna [description = "A lush patch of dark-purple belladonna flowers."];
+            }
+        }
+
+        subgraph cluster009 {
+            node [shape = "none"];
+            castle [description = "A magnificent castle"]
+            subgraph furniture {
+                node [shape = "hexagon"];
+                throne [description = "A golden throne elevated on a raised platform."];
+            }
+            subgraph characters {
+                node [shape = "ellipse"];
+                king [description = "The King"];
+            }
+        }
+
+        subgraph cluster999 {
+            node [shape = "none"];
+            storeroom [description = "Storage for any entities not placed in the game"]
+            subgraph characters {
+                node [shape = "ellipse"];
+                lumberjack [description = "A burly wood cutter"];
+            }
+            subgraph artefacts {
+                node [shape = "diamond"];
+                log [description = "A heavy wooden log"];
+                shovel [description = "A sturdy shovel"];
+                gold [description = "A big pot of gold"];
+            }
+            subgraph furniture {
+                node [shape = "hexagon"];
+                hole [description = "A deep hole in the ground"];
+            }
+        }
+
+    }
+
+    subgraph paths {
+        cabin -> forest;
+        forest -> cabin;
+        forest -> tunnel;
+        tunnel -> forest;
+        cellar -> cabin;
+        forest -> riverbank
+        riverbank -> forest
+        clearing -> riverbank
+        clearing -> castlegate
+        castlegate -> clearing
+        castle -> castlegate
+    }
+
+}

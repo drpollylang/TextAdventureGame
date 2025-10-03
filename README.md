@@ -6,7 +6,7 @@ By writing your own actions and entities files (see `stag/cw-stag/config/` for e
 
 
 ##### Demo
-<img src="https://github.com/drpollylang/TextAdventureGame/blob/main/assets/demos/stag-basic-example.gif" alt="Loading gif, please wait..." style="height:40vh;">
+<img src="https://github.com/drpollylang/TextAdventureGame/blob/main/assets/demos/stag-basic-example.gif" alt="Loading gif, please wait..." style="height:55vh;">
 
 
 # Installation and Setup
@@ -18,7 +18,7 @@ If using VS code, ensure that the `Java` and `Maven for Java` extensions are ins
 Clone the repo using:
 
 ```
-git clone
+git clone https://github.com/drpollylang/TextAdventureGame.git
 ```
 
 ## Opening a connection to the server
